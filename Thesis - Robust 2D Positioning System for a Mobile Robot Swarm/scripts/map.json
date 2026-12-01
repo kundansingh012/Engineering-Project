@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "created": "2026-10-28T21:03:46.621941",
+    "units": "meters",
+    "coordinate_frame_note": "x,y relative to wherever Z was pressed at the start of this recording session",
+    "heading_convention": "ccw_math_for_xy_bearing"
+  },
+  "boundary": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      2.0086,
+      -0.0819
+    ],
+    [
+      1.9098,
+      -1.5495
+    ],
+    [
+      0.1061,
+      -1.4237
+    ],
+    [
+      0.0884,
+      -0.0664
+    ]
+  ],
+  "obstacles": [
+    {
+      "id": "obstacle_1",
+      "points": [
+        [
+          1.0573,
+          -0.6588
+        ],
+        [
+          1.3958,
+          -0.6553
+        ],
+        [
+          1.4149,
+          -0.9968
+        ],
+        [
+          1.0507,
+          -1.0233
+        ],
+        [
+          1.0839,
+          -0.6094
+        ]
+      ]
+    }
+  ]
+}
