@@ -1,3 +1,8 @@
 .idea/
 **/arduino_secrets.h
 Claude outputs/
+
+# KiCad local history, backups and user settings
+.history/
+*-backups/
+*.kicad_prl
