@@ -2,11 +2,23 @@
 
 A digital control system that holds a steel ball at a chosen position on a tilting beam, using a single geared DC motor. I identified the motor and mechanical parameters by experiment, derived the equations of motion, built a numerical (Euler) model in MATLAB, validated it against the real rig, and implemented a cascaded PID controller on a Teensy 4.0. A CNN running on a laptop webcam recognises cards and sends the ball to a different position for each card.
 
-Developed for MTRN8066 Advanced Mechatronics at Macquarie University (2026).
+Individual project for MTRN8066 Advanced Mechatronics at Macquarie University (2026).
 
 <p align="center">
   <img src="images/apparatus-labelled.jpg" alt="Labelled ball-beam apparatus: Teensy 4.0, L298N driver, NeveRest gear motor, encoder, beam and linear displacement sensor" width="560">
 </p>
+
+## My contribution
+
+I completed this project on my own, from hardware to software:
+
+- Assembled and wired the rig, and drew the circuit schematic in KiCad
+- Ran the bench tests that identify the motor, friction and mechanical parameters
+- Derived the equations of motion and built the Euler simulation in MATLAB
+- Wrote the Teensy firmware for the cascaded PID controller, deadband compensation and gravity feedforward, and tuned it on the hardware
+- Validated the model against open-loop and closed-loop experiments
+- Built the CNN card-recognition pipeline (data collection, training and live classification) and its serial link to the Teensy
+- Wrote the final report
 
 ## Highlights
 
