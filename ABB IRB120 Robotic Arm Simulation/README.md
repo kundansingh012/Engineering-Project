@@ -2,7 +2,7 @@
 
 Offline programming of an ABB IRB120 industrial robot in RobotStudio to write a name on paper with a pen tool. The work covers building the tool, calibrating its tool centre point (TCP), setting up the workstation, generating the writing path, and transferring the program to the real robot.
 
-**Demonstration video:** [Watch on Google Drive](https://drive.google.com/file/d/1JGJSQJtmIBj57lg4zQ2QsrylhnvFJI0F/view?usp=drive_link)
+**Demonstration video:** [Watch the robot simulation](https://1drv.ms/v/c/b7bc7fedc541007c/IQBOFYcZxvkfS61xEhoiT699AU3b63hj3Uz0A_uxdA1jbSE?e=GKOZ5o)
 
 <p align="center">
   <img src="images/writing-path.png" alt="Generated writing path over the paper in RobotStudio" width="600">
