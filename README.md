@@ -34,4 +34,4 @@ More of my data analysis and machine learning work is in the [DATA-PROJECTS](htt
 ## Contact
 
 - LinkedIn: [linkedin.com/in/kundan-singh-shekhawat](https://linkedin.com/in/kundan-singh-shekhawat)
-- Email: [kundansingh.shekhawat@students.mq.edu.au](mailto:kundansingh.shekhawat@students.mq.edu.au)
+- Email: [kunalshekhawat33@gmail.com](mailto:kunalshekhawat33@gmail.com)
