@@ -4,7 +4,7 @@ A two-wheeled rover driven by the body's own electrical signals: brain activity 
 
 Prepared as a hands-on build and lesson plan for Robothink (November 2025).
 
-**Demonstration videos:** [Video 1](https://kundansingh012.github.io/video/eeg-demo.mp4) ([download](video/eeg-demo.mp4)) · [Video 2: full build](https://1drv.ms/v/c/b7bc7fedc541007c/IQBGOEvs_o-9TZHfzMdk4lNqAYDXF8sePLTSyANUe7OO4oE?e=k5T6Cl)
+**Demonstration videos:** [Video 1](https://kundansingh012.github.io/video/eeg-demo.mp4) ([download](video/eeg-demo.mp4)) · [Video 2: full build](https://kundansingh012.github.io/video/eeg-build.mp4) ([download](video/eeg-build.mp4))
 
 <p align="center">
   <img src="images/rover.jpg" alt="The assembled rover with motor driver and XIAO ESP32C6" width="480">
