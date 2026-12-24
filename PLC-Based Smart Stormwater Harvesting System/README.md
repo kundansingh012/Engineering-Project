@@ -4,7 +4,7 @@ A PLC control system for a simplified stormwater harvesting and filtering plant:
 
 Built on an Omron Sysmac training rig, where pneumatic cylinders stand in for the plant's valves and four pushbuttons stand in for its sensors.
 
-**Demonstration video:** [Watch the PLC system in action](video/plc-demo.mp4)
+**Demonstration video:** [Watch the PLC system in action](https://kundansingh012.github.io/video/plc-demo.mp4) ([download](video/plc-demo.mp4))
 
 <p align="center">
   <img src="images/hmi-process-control.png" alt="HMI process control screen showing tanks, valves, pump and UV filter" width="640">

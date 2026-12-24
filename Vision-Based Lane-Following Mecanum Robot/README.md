@@ -6,7 +6,7 @@ A mecanum-wheeled robot that I designed in SolidWorks, 3D printed and wired myse
   <img src="images/live-run-with-app.jpg" alt="The robot following the blue-tape track, next to the live web app showing the camera view, bird's-eye view, track map and drive controls" width="760">
 </p>
 
-**Demonstration video:** [Watch the robot run the track with the live web app](video/lane-demo.mp4)
+**Demonstration video:** [Watch the robot run the track with the live web app](https://kundansingh012.github.io/video/lane-demo.mp4) ([download](video/lane-demo.mp4))
 
 ## My contribution
 

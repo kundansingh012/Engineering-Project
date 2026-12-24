@@ -4,7 +4,7 @@ A digital control system that holds a steel ball at a chosen position on a tilti
 
 Individual project for MTRN8066 Advanced Mechatronics at Macquarie University (2026).
 
-**Demonstration video:** [Watch the ball-beam controller in action](video/ball-beam-demo.mp4)
+**Demonstration video:** [Watch the ball-beam controller in action](https://kundansingh012.github.io/video/ball-beam-demo.mp4) ([download](video/ball-beam-demo.mp4))
 
 <p align="center">
   <img src="images/apparatus-labelled.jpg" alt="Labelled ball-beam apparatus: Teensy 4.0, L298N driver, NeveRest gear motor, encoder, beam and linear displacement sensor" width="560">
