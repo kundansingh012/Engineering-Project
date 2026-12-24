@@ -4,7 +4,7 @@ An autonomous package-transport system: a ROS 2 rover maps a sandbox with LiDAR,
 
 Built as the major project for MTRN6060 (Robotics and Automation) at Macquarie University by a team of three.
 
-**Demonstration videos:** [Video 1](https://1drv.ms/v/c/b7bc7fedc541007c/IQDzyrTCrU60R6cNzBLaaQeOAQKh_YpMyjq3TBgrkwkjIv4?e=k87ogq) · [Video 2: block pick-up](https://1drv.ms/v/c/b7bc7fedc541007c/IQB4j9q-psnYQbRjsm17h547AYm7jREEF0S2t8nHDqYyZlc?e=ByTCCX)
+**Demonstration videos:** [Video 1](https://1drv.ms/v/c/b7bc7fedc541007c/IQDzyrTCrU60R6cNzBLaaQeOAQKh_YpMyjq3TBgrkwkjIv4?e=k87ogq) · [Video 2: block pick-up](video/ros2-demo.mp4)
 
 <p align="center">
   <img src="images/rover-waypoints.jpg" alt="The rover at its pickup waypoints in the sandbox" width="820">
