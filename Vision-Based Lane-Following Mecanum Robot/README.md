@@ -118,10 +118,10 @@ images/                  figures used in this README
 
 ## Control board (designed, not yet fabricated)
 
-The rover runs on loose wiring today. To replace it I designed a control and power board in KiCad 10 that plugs onto the Arduino Mega as a shield. The full project, with schematics, layout, Gerbers, BOM, STEP model, design notes and test plan, is in its own repository: **[Jetty-Rover-Control-Board](https://github.com/kundansingh012/Jetty-Rover-Control-Board)**.
+The rover runs on loose wiring today. To replace it I designed a control and power board in KiCad 10. Rev A was a shield for the Arduino Mega; rev B is a fully custom board with the Mega's processor, the ATmega2560, on the board, keeping the Mega's pin mapping and bootloader so the rover firmware in `arduino/` runs unchanged. The full project, with schematics, layout, Gerbers, BOM, STEP model, design notes and test plan, is in its own repository: **[Jetty-Rover-Control-Board](https://github.com/kundansingh012/Jetty-Rover-Control-Board)**.
 
 <p align="center">
-  <img src="images/pcb-board-iso.jpg" width="760" alt="Rev A control board in 3D, exported from KiCad with the component models">
+  <img src="images/pcb-board-iso.jpg" width="760" alt="Rev B control board in 3D, exported from KiCad with the component models">
 </p>
 
 **Key design decisions**
@@ -130,17 +130,18 @@ The rover runs on loose wiring today. To replace it I designed a control and pow
 | --- | --- |
 | Input protection | 4S LiPo (12.8 to 16.8 V) through an XT60, a 15 A fuse, a P-FET reverse-polarity block and a TVS |
 | Jetson supply | TPS54560B buck, 5 V at 5 A on its own rail, so motor noise and logic load never brown out the Jetson |
-| Logic supply | LMR33630A buck, 5 V at 3 A for the Mega, encoders and ten 3-pin IO ports; AMS1117 for 3.3 V |
-| Motor drivers | Four DRV8874 H-bridges, one per geared motor, with current sense back to the Mega and a 3 A current limit; each motor and its encoder share one connector |
-| IMU | BMI088 on board, on 3.3 V I2C, level-shifted to the 5 V Mega, plus a Qwiic port |
-| Jetson link | Level-shifted UART between the Jetson Nano (3.3 V) and the Mega (5 V) |
-| Layout | 150 x 100 mm, two layers, 2 oz copper; ground pour on the back, a 2.5 mm VBAT trunk along the motor drivers, thermal vias under the buck converters and drivers |
-| Testability | 59 labelled test points on every rail, motor output, encoder and bus, for in-circuit and functional test |
+| Microcontroller | ATmega2560 with a 16 MHz crystal and an ISP header for the bootloader; USB-C through a CH340C with auto-reset, so the Arduino IDE uploads as it does to a Mega, and USB alone powers the MCU for flashing |
+| Logic supply | LMR33630A buck, 5 V at 3 A for the MCU, encoders and ten 3-pin IO ports; AMS1117 for 3.3 V |
+| Motor drivers | Four DRV8874 H-bridges, one per geared motor, with current sense back to the MCU and a 3 A current limit; each motor and its encoder share one connector |
+| IMU | BMI088 on board, on 3.3 V I2C, level-shifted to the 5 V MCU, plus a Qwiic port |
+| Jetson link | Level-shifted UART between the Jetson Nano (3.3 V) and the MCU (5 V) |
+| Layout | 130 x 95 mm, four layers: a solid ground plane on layer 2, layer 3 split into 5 V logic, MCU 5 V, 3.3 V and battery regions; VBAT copper along the driver row with each driver's capacitors at its pins; thermal vias under the bucks and drivers |
+| Testability | 67 labelled test points on every rail, motor output, encoder and bus, for in-circuit and functional test |
 
 <table>
   <tr>
-    <td><img src="images/pcb-board-top.jpg" alt="Top view of the board: motor connectors along the top edge, power section on the right, Mega headers and IO ports in the middle"></td>
-    <td><img src="images/pcb-layout-front-copper.jpg" alt="Front copper layer: signal routing, the VBAT trunk to the motor drivers and the power pours"></td>
+    <td><img src="images/pcb-board-top.jpg" alt="Top view of the board: motor connectors and drivers along the top edge, power section on the right, ATmega2560 and USB-C bottom left, IO headers along the bottom edge"></td>
+    <td><img src="images/pcb-layout-front-copper.jpg" alt="Front copper layer: signal routing and the power pours"></td>
   </tr>
   <tr>
     <td align="center">Top view</td>
@@ -155,7 +156,7 @@ The rover runs on loose wiring today. To replace it I designed a control and pow
   <img src="images/pcb-schematic-motors.png" width="760" alt="Motor schematic: four DRV8874 H-bridges with current sense and encoder connectors">
 </p>
 
-**Checks so far.** The KiCad electrical rules check and design rules check (JLCPCB 2-layer rules) both report 0 errors and 0 warnings, every net is routed and the board matches the schematic. These are software checks only: the board has not been made or measured yet. When it arrives it will go through the written test plan (unpowered checks, powered rail checks on a current-limited supply, protection tests) and an Arduino functional-test sketch that prints PASS or FAIL for each block. Both are in the [board repository](https://github.com/kundansingh012/Jetty-Rover-Control-Board).
+**Checks so far.** The KiCad electrical rules check and design rules check (JLCPCB 4-layer rules) both report 0 errors and 0 warnings, every net is routed and the board matches the schematic. These are software checks only: the board has not been made or measured yet. Rev A is kept in the board repository under the tag `rev-A`. When it arrives it will go through the written test plan (unpowered checks, powered rail checks on a current-limited supply, protection tests) and an Arduino functional-test sketch that prints PASS or FAIL for each block. Both are in the [board repository](https://github.com/kundansingh012/Jetty-Rover-Control-Board).
 
 ## Related project
 
