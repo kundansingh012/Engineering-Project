@@ -6,3 +6,6 @@ Claude outputs/
 .history/
 *-backups/
 *.kicad_prl
+
+# Rover control board has its own repo: github.com/kundansingh012/Jetty-Rover-Control-Board
+Vision-Based Lane-Following Mecanum Robot/pcb/
